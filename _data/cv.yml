@@ -11,6 +11,7 @@ cv:
         studyType: Ph.D.
         start_date: Aug 2026
         highlights:
+          - "GPA: 4.0 / 4.0"
           - "Advisor: Prof. Nishil Talati"
       - institution: Seoul National University
         area: Electrical and Computer Engineering
@@ -27,6 +28,9 @@ cv:
         start_date: Aug 2026
         highlights:
           - Defining and optimizing agent-level fairness in agentic LLM serving
+          - >-
+            Proposed Duru, a fair scheduler integrated into
+            [NVIDIA Dynamo](https://github.com/ai-dynamo/dynamo/commit/ca1c6877283f7591eeb61ac5c17c9d410caf299e)
       - company: HyperAccel
         position: Runtime Intern
         start_date: Mar 2026
