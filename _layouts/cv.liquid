@@ -5,8 +5,9 @@ layout: default
 
 {% if site.plugins contains 'al_folio_cv' and cv_feature_enabled %}
   <style>
-    .cv .list-group > .list-group-item::marker {
-      content: '';
+    .cv .list-group,
+    .cv .list-group > .list-group-item {
+      list-style: none;
     }
 
     .cv .list-group-item > .row:has(> .date-column) {
